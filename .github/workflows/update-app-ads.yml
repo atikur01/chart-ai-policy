@@ -1,4 +1,4 @@
-name: Auto Update app-ads.txt
+name: Auto Update app-ads1.txt
 
 on:
   push:
